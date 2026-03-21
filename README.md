@@ -26,7 +26,7 @@ This GitHub repository is used as a public marketing page for the template and a
 
 ## Key Features
 
-- **AI-Ready Documentation:** The codebase includes [`CLAUDE.md`](./CLAUDE.md) and [`AGENTS.md`](./AGENTS.md) files with architecture details, commands, and coding conventions, plus an [`instructions/`](./instructions/) folder with 16 step-by-step customization guides — so AI agents and LLMs can understand and modify the code effectively.
+- **AI-Ready Documentation:** The codebase includes CLAUDE.md and AGENTS.md files with architecture details, commands, and coding conventions, plus an INSTRUCTIONS folder with 16 step-by-step customization guides (.md files) — so AI agents and LLMs can understand and modify the code effectively.
 - **Modern Tech Stack:** Built with React, Vite, TypeScript, and Tailwind CSS for a fast, scalable, and developer-friendly experience.
 - **Advanced UI/UX:** A clean, intuitive, and fully responsive design that looks great on any device.
 - **Modular Architecture:** The component-based structure makes it easy to customize, extend, and scale the application to fit your needs.
@@ -60,8 +60,8 @@ This GitHub repository is used as a public marketing page for the template and a
 
 ## Demo
 
-- Live website: [agency-website-template-vite.vercel.app](https://agency-website-template-vite.vercel.app/)
-- Full source code: [Buy on Gumroad](https://avencadigital.gumroad.com/l/digital-agency-website)
+- Live website: [DEMO](https://agency-website-template-vite.vercel.app/)
+- Full source code: [I want this!](https://avencadigital.gumroad.com/l/digital-agency-website)
 
 ## Project Structure
 
@@ -117,7 +117,7 @@ The application features a robust multilingual system powered by React Context. 
 
 ### Theme Customization
 
-The application's theme is configured in [`src/index.css`](./src/index.css) using Tailwind CSS 4 `@theme` tokens and CSS variables. Update colors, fonts, spacing tokens, and animations there to match your brand identity.
+The application's theme is configured using Tailwind CSS 4 `@theme` tokens and CSS variables. Update colors, fonts, spacing tokens, and animations there to match your brand identity.
 
 ### Component Customization
 
