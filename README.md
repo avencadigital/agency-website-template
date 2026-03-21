@@ -2,7 +2,7 @@
   <img src="./PREVIEW.webp" alt="Preview of the Multi-Purpose Agency Template" width="100%" />
 </p>
 
-# Multi-Purpose Agency Template -- Digital Marketing, Freelancer, Automation & More
+# Multi-Purpose Agency Template - Digital Marketing, Freelancer, Automation & More
 
 This is a modern and fully customizable web template designed for digital marketing agencies, AI/automation specialists, freelancers, SaaS companies, consulting firms, and various professional services. Built with a powerful tech stack, this template offers a seamless and high-performance user experience, making it easy to attract and engage clients across multiple industries.
 
